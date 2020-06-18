@@ -57,5 +57,6 @@ under frameworks/av - with limited size & performance.
     -    emplace("libcodec2_soft_vp9dec.so");
          emplace("libcodec2_soft_vp9enc.so");
 
-Video decoder could be tested with [Cobalt.apk](https://drive.google.com/file/d/1F62gqo5u6cOvjtSsCScU54EWjPWVMYgZ)
-Try 'adb install' the apk. It is built from https://www.cobalt.dev/development/setup-android.html
+Video decoder could be tested by adb install [Cobalt.apk](https://drive.google.com/file/d/1F62gqo5u6cOvjtSsCScU54EWjPWVMYgZ)
+
+The apk is built from https://www.cobalt.dev/development/setup-android.html
