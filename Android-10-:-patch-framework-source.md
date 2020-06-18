@@ -39,7 +39,7 @@ under frameworks/av - with limited size & performance.
              CHECK(mConverter->isValid());
     +    } else if (halFormat == HAL_PIXEL_FORMAT_RGBA_8888 &&
     +            mColorFormat == OMX_COLOR_FormatYUV420Planar) {
-    +        mConverter = new ColorConverter(
+    +        mConverter = new https://www.cobalt.dev/development/setup-android.htmlColorConverter(
     +                mColorFormat, OMX_COLOR_Format32BitRGBA8888);
     +        CHECK(mConverter->isValid());https://drive.google.com/file/d/1F62gqo5u6cOvjtSsCScU54EWjPWVMYgZ
          }
@@ -57,6 +57,6 @@ under frameworks/av - with limited size & performance.
     -    emplace("libcodec2_soft_vp9dec.so");
          emplace("libcodec2_soft_vp9enc.so");
 
-Video decoder could be tested by 'adb install [Cobalt.apk](https://drive.google.com/file/d/1F62gqo5u6cOvjtSsCScU54EWjPWVMYgZ)'
+Video decoding could be tested by 'adb install [Cobalt.apk](https://drive.google.com/file/d/1F62gqo5u6cOvjtSsCScU54EWjPWVMYgZ)'
 
 The apk is built from https://www.cobalt.dev/development/setup-android.html
