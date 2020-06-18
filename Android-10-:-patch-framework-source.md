@@ -41,7 +41,7 @@ under frameworks/av - with limited size & performance.
     +            mColorFormat == OMX_COLOR_FormatYUV420Planar) {
     +        mConverter = new https://www.cobalt.dev/development/setup-android.htmlColorConverter(
     +                mColorFormat, OMX_COLOR_Format32BitRGBA8888);
-    +        CHECK(mConverter->isValid());https://drive.google.com/file/d/1F62gqo5u6cOvjtSsCScU54EWjPWVMYgZ
+    +        CHECK(mConverter->isValid());
          }
 
 
