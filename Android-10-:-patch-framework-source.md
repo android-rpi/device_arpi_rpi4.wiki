@@ -21,8 +21,10 @@ Apply following patch under packages/apps/TvSettings
     -   </EditText>
 
 
-### Enable SW video decoder
-HW video decoder is not ready yet. SW mode could be used by applying following changes
+### Enable Legacy SW video decoder
+HW video decoder and Codec2 SW video decoder are not supported yet.
+
+Legacy SW video decoder could be enabled by applying following changes
 under frameworks/av
 
     media/libstagefright/colorconversion/SoftwareRenderer.cpp
