@@ -35,7 +35,6 @@ under frameworks/av - with limited size & performance.
     +            break;
     +        }
          case OMX_TI_COLOR_FormatYUV420SemiPlanar:
-
     @@ line 182
              CHECK(mConverter->isValid());
     +    } else if (halFormat == HAL_PIXEL_FORMAT_RGBA_8888 &&
@@ -44,3 +43,16 @@ under frameworks/av - with limited size & performance.
     +                mColorFormat, OMX_COLOR_Format32BitRGBA8888);
     +        CHECK(mConverter->isValid());
          }
+
+
+
+    media/codec2/vndk/C2Store.cpp
+    @@ line 851 @@ C2PlatformComponentStore::C2PlatformComponentStore()
+         //emplace("libcodec2_soft_av1dec_aom.so"); // deprecated for the gav1 implementation
+    -    emplace("libcodec2_soft_av1dec_gav1.so");
+    -    emplace("libcodec2_soft_avcdec.so");
+         emplace("libcodec2_soft_avcenc.so");
+    @@ line 873
+         emplace("libcodec2_soft_vp8enc.so");
+    -    emplace("libcodec2_soft_vp9dec.so");
+         emplace("libcodec2_soft_vp9enc.so");
