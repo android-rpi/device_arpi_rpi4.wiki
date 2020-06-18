@@ -23,7 +23,7 @@ Apply following patch under packages/apps/TvSettings
 
 ### Enable SW video decoder
 HW video decoder is not ready yet. SW mode could be used by applying following changes
-under frameworks/av - with limited size & performance.
+under frameworks/av
 
     media/libstagefright/colorconversion/SoftwareRenderer.cpp
     @@ line 128 @@ void SoftwareRenderer::resetFormatIfChanged(
