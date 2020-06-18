@@ -22,10 +22,9 @@ Apply following patch under packages/apps/TvSettings
 
 
 ### Enable Legacy SW video decoder
-HW video decoder and Codec2 SW video decoder are not supported yet.
+HW decoder and Codec2 SW decoder are not supported yet.
 
-Legacy SW video decoder could be enabled by applying following changes
-under frameworks/av
+Legacy stagefright SW decoder could be enabled by applying following changes under frameworks/av
 
     media/libstagefright/colorconversion/SoftwareRenderer.cpp
     @@ line 128 @@ void SoftwareRenderer::resetFormatIfChanged(
