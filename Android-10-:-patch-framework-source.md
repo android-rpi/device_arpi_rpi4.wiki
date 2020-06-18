@@ -15,6 +15,8 @@ Apply following patch under packages/apps/TvSettings
             android:gravity="center_vertical"
             android:imeOptions="actionNext|flagNoExtractUi"
     +       android:inputType="text" />
+
+
     -       android:inputType="text">
     -   </EditText>
 
@@ -33,3 +35,12 @@ under frameworks/av - with limited size & performance.
     +            break;
     +        }
          case OMX_TI_COLOR_FormatYUV420SemiPlanar:
+
+    @@ line 182
+             CHECK(mConverter->isValid());
+    +    } else if (halFormat == HAL_PIXEL_FORMAT_RGBA_8888 &&
+    +            mColorFormat == OMX_COLOR_FormatYUV420Planar) {
+    +        mConverter = new ColorConverter(
+    +                mColorFormat, OMX_COLOR_Format32BitRGBA8888);
+    +        CHECK(mConverter->isValid());
+         }
