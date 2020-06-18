@@ -17,3 +17,19 @@ Apply following patch under packages/apps/TvSettings
     +       android:inputType="text" />
     -       android:inputType="text">
     -   </EditText>
+
+
+### Enable SW video decoder
+HW video decoder is not ready yet. SW mode could be used by applying following changes
+under frameworks/av - with limited size & performance.
+
+    media/libstagefright/colorconversion/SoftwareRenderer.cpp
+    @@ line 128 @@ void SoftwareRenderer::resetFormatIfChanged(
+         case OMX_TI_COLOR_FormatYUV420Planar:
+    +        {
+    +            halFormat = HAL_PIXEL_FORMAT_RGBA_8888;
+    +            bufWidth = (mCropWidth + 1) & ~1;
+    +            bufHeight = (mCropHeight + 1) & ~1;
+    +            break;
+    +        }
+         case OMX_TI_COLOR_FormatYUV420SemiPlanar:
