@@ -41,7 +41,7 @@ under frameworks/av - with limited size & performance.
     +            mColorFormat == OMX_COLOR_FormatYUV420Planar) {
     +        mConverter = new ColorConverter(
     +                mColorFormat, OMX_COLOR_Format32BitRGBA8888);
-    +        CHECK(mConverter->isValid());
+    +        CHECK(mConverter->isValid());https://drive.google.com/file/d/1F62gqo5u6cOvjtSsCScU54EWjPWVMYgZ
          }
 
 
@@ -56,3 +56,6 @@ under frameworks/av - with limited size & performance.
          emplace("libcodec2_soft_vp8enc.so");
     -    emplace("libcodec2_soft_vp9dec.so");
          emplace("libcodec2_soft_vp9enc.so");
+
+Video decoder could be tested with [Cobalt.apk](https://drive.google.com/file/d/1F62gqo5u6cOvjtSsCScU54EWjPWVMYgZ)
+Try 'adb install' the apk. It is built from https://www.cobalt.dev/development/setup-android.html
