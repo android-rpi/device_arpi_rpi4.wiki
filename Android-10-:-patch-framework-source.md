@@ -39,7 +39,7 @@ under frameworks/av
              CHECK(mConverter->isValid());
     +    } else if (halFormat == HAL_PIXEL_FORMAT_RGBA_8888 &&
     +            mColorFormat == OMX_COLOR_FormatYUV420Planar) {
-    +        mConverter = new https://www.cobalt.dev/development/setup-android.htmlColorConverter(
+    +        mConverter = new ColorConverter(
     +                mColorFormat, OMX_COLOR_Format32BitRGBA8888);
     +        CHECK(mConverter->isValid());
          }
