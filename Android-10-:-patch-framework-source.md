@@ -28,14 +28,14 @@ Legacy stagefright SW decoder could be enabled by applying following changes und
 
     media/libstagefright/colorconversion/SoftwareRenderer.cpp
     @@ line 128 @@ void SoftwareRenderer::resetFormatIfChanged(
-         case OMX_TI_COLOR_FormatYUV420Planar:
+         case OMX_COLOR_FormatYUV420Planar:
     +        {
     +            halFormat = HAL_PIXEL_FORMAT_RGBA_8888;
     +            bufWidth = (mCropWidth + 1) & ~1;
     +            bufHeight = (mCropHeight + 1) & ~1;
     +            break;
     +        }
-         case OMX_TI_COLOR_FormatYUV420SemiPlanar:
+         case OMX_COLOR_FormatYUV420SemiPlanar:
     @@ line 182
              CHECK(mConverter->isValid());
     +    } else if (halFormat == HAL_PIXEL_FORMAT_RGBA_8888 &&
