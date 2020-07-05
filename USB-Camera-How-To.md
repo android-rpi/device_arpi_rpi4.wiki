@@ -8,7 +8,7 @@ Currently YV12 pixel format is not yet supported by ARPi, Then camera HAL is mod
 
 [https://github.com/android-rpi/hardware_arpi/tree/arpi-10/camera](https://github.com/android-rpi/hardware_arpi/tree/arpi-10/camera)
 
-Recording will not work. Only preview and JPEG-capture are enabled.
+Recording will not work. Only preview and JPEG-capture are working.
 
 
 ### Sample App
