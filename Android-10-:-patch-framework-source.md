@@ -15,8 +15,6 @@ Apply following patch under packages/apps/TvSettings
             android:gravity="center_vertical"
             android:imeOptions="actionNext|flagNoExtractUi"
     +       android:inputType="text" />
-
-
     -       android:inputType="text">
     -   </EditText>
 
