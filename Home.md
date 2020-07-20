@@ -3,8 +3,8 @@
 Screen resolution : 1280x720
 
 Keymap with generic PC keyboard
+- Esc : Back
 - F1 : Home
-- F2 : Back
 - F11 : Volume Down
 - F12 : Volume Up
 
