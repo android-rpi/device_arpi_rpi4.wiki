@@ -11,6 +11,18 @@ Apply following change under **platform_testing/**
          resolv_unit_test \
 
 
+### Enable audio-hal 64bit build
+
+Apply following changes under **hardware/interfaces/**
+
+    audio/common/all-versions/default/service/Android.bp
+    @@ line 9
+         // having two binaries installable to the same location even if they are
+         // not installed in the same build.
+    -    compile_multilib: "32",
+         srcs: ["service.cpp"],
+
+
 ### Enable mediaserver 64bit build
 
 Apply following changes under **frameworks/av/**
