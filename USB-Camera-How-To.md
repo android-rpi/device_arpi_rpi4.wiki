@@ -1,10 +1,10 @@
 ### USB Camera HAL
 
-AOSP external USB camera HAL in following link is enabled on ARPi build.
+AOSP external USB camera HAL in following link is enabled on arpi-10 build.
 
 [https://source.android.com/devices/camera/external-usb-cameras](https://source.android.com/devices/camera/external-usb-cameras)
 
-Currently YV12 pixel format is not yet supported by ARPi, Then camera HAL is modified to use RGBA_8888 format.
+On arpi-10, YV12 pixel format is not supported, Then camera HAL is modified to use RGBA_8888 format.
 
 [https://github.com/android-rpi/hardware_arpi/tree/arpi-10/camera](https://github.com/android-rpi/hardware_arpi/tree/arpi-10/camera)
 
