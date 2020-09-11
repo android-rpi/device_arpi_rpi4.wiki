@@ -73,6 +73,6 @@ Legacy stagefright SW decoder could be enabled by applying following changes und
     -    emplace("libcodec2_soft_vp9dec.so");
          emplace("libcodec2_soft_vp9enc.so");
 
-Video decoding could be tested by 'adb install [Cobalt.apk](https://drive.google.com/file/d/1F62gqo5u6cOvjtSsCScU54EWjPWVMYgZ)'
+Video decoding could be tested by 'adb install [Cobalt_arm32.apk](https://drive.google.com/file/d/1F62gqo5u6cOvjtSsCScU54EWjPWVMYgZ)'
 
 The apk is built from https://www.cobalt.dev/development/setup-android.html
