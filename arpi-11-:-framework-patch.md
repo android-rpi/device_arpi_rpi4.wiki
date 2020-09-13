@@ -11,7 +11,7 @@ Apply following change under **platform_testing/**
          resolv_unit_test \
 
 
-### Enable audio-hal 64bit build
+### Enable audio & camera hal 64bit build
 
 Apply following changes under **hardware/interfaces/**
 
@@ -23,16 +23,34 @@ Apply following changes under **hardware/interfaces/**
          srcs: ["service.cpp"],
 
 
-### Enable mediaserver 64bit build
+    camera/provider/2.5/default/Android.bp
+    @@ line 155
+         relative_install_path: "hw",
+         srcs: ["external-service.cpp"],
+    -    compile_multilib: "32",
+         init_rc: ["android.hardware.camera.provider@2.5-external-service.rc"],
+         shared_libs: [
+
+
+### Enable cameraserver & mediaserver 64bit build
 
 Apply following changes under **frameworks/av/**
+
+    camera/cameraserver/Android.bp
+    @@ line 38
+             "android.hardware.camera.device@3.4",
+         ],
+    -    compile_multilib: "32",
+         cflags: [
+             "-Wall",
+
 
     media/mediaserver/Android.bp
     @@ line 34
             "frameworks/av/services/mediaresourcemanager",
          ],
 
-    -    // back to 32-bit, b/126502613
+         // back to 32-bit, b/126502613
     -    compile_multilib: "32",
 
          init_rc: ["mediaserver.rc"],
@@ -67,8 +85,8 @@ Apply following changes under **frameworks/av/**
     -        "libstagefright_soft_vpxenc",
     -        "libstagefright_softomx_plugin",
     -    ],
-    -
-    -    // OMX interfaces force this to stay in 32-bit mode;
+    
+         // OMX interfaces force this to stay in 32-bit mode;
     -    compile_multilib: "32",
 
          init_rc: ["android.hardware.media.omx@1.0-service.rc"],
