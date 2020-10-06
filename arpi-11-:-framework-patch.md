@@ -129,13 +129,13 @@ Apply following changes under **frameworks/av/**
 
 
 
-Replace following file under **frameworks/av**
+Replace following file under **frameworks/av** with [mediacodec-arm64.policy](https://drive.google.com/file/d/1bIIippJC4axeo2-BlY8O6z40u8AhfPeB)
 
     services/mediacodec/seccomp_policy/mediacodec-arm64.policy 
 
-with [mediacodec-arm64.policy](https://drive.google.com/file/d/1bIIippJC4axeo2-BlY8O6z40u8AhfPeB)
 
 
+After build and android working on the device, 
 **Video playback** could be tested by 'adb install [Cobalt_arm64.apk](https://drive.google.com/file/d/1MpEvgF18XvPfTAdufkxZtFiLNAIAO-eJ)' 
 
 (Select 720p in video-quality menu. 1080p has problem)
