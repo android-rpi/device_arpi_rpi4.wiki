@@ -136,7 +136,10 @@ Replace following file under **frameworks/av**
 with [mediacodec-arm64.policy](https://drive.google.com/file/d/1bIIippJC4axeo2-BlY8O6z40u8AhfPeB)
 
 
-**Video playback** could be tested by 'adb install [Cobalt_arm64.apk](https://drive.google.com/file/d/1MpEvgF18XvPfTAdufkxZtFiLNAIAO-eJ)'
+**Video playback** could be tested by 'adb install [Cobalt_arm64.apk](https://drive.google.com/file/d/1MpEvgF18XvPfTAdufkxZtFiLNAIAO-eJ)' 
+
+(Select 720p in video-quality menu. 1080p has problem)
 
 The apk is built from https://www.cobalt.dev/development/setup-android.html
+
 
