@@ -33,7 +33,7 @@ Apply following changes under packages/apps/TvSettings
 
 
 ### Disable Low Power Mode of Bluetooth
-Workaround for bt_hci timeout. From https://github.com/android-rpi/device_arpi_rpi4/issues/25#issuecomment-673996293
+Patch from https://github.com/android-rpi/device_arpi_rpi4/issues/25#issuecomment-673996293
 
 Apply following changes under **hardware/interfaces/**
 
@@ -46,6 +46,47 @@ Apply following changes under **hardware/interfaces/**
     +  bt_vendor_lpm_mode_t mode = BT_VND_LPM_DISABLE;
        lib_interface_->op(BT_VND_OP_LPM_SET_MODE, &mode);
 
+
+### Add HW reset on Bluetooth HCI startup_timer_expired()
+Workaround for bt_hci timeout. Information from following links :
+
+https://github.com/raspberrypi/linux/issues/2832
+
+https://github.com/raspberrypi/userland/blob/master/host_applications/linux/apps/vcmailbox/vcmailbox.c
+
+Apply following patch under **system/bt/**
+
+    hci/src/hci_layer.cc
+    @@ line 375
+       startup_future = NULL;
+     }
+
+    +#include <sys/ioctl.h>
+    +static void hw_reset(bool reset) {
+    +  unsigned buf[8] = { 8 * 4, 0, 0x38041, 8, 8, 128, 0, 0};
+    +  buf[6] = reset ? 0 : 1;
+    +  int fd = open("/dev/vcio", 0);
+    +  if (fd >= 0) {
+    +    ioctl(fd, _IOWR(100, 0, char *), buf);
+    +    close(fd);
+    +  }
+    +}
+ 
+     static void startup_timer_expired(UNUSED_ATTR void* context) {
+       LOG_ERROR(LOG_TAG, "%s", __func__);
+
+       LOG_EVENT_INT(BT_HCI_TIMEOUT_TAG_NUM, HCI_STARTUP_TIMED_OUT);
+
+       hci_close();
+       if (abort_timer.IsScheduled()) {
+         LOG_ERROR(LOG_TAG, "%s: waiting for abort_timer", __func__);
+         return;
+       }
+    +  hw_reset(true);
+    +  sleep(2);
+    +  hw_reset(false);
+       abort();
+     }
 
 ### Enable audio & camera hal 64bit build
 
