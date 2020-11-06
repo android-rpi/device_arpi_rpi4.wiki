@@ -14,5 +14,5 @@ https://github.com/android-rpi/RpCamera
 
 Added TensorFlow-Lite classifier code clipped from https://github.com/hoitab/TFLClassify
 
-with this model https://tfhub.dev/tensorflow/lite-model/mobilenet_v1_1.0_224/1/default
+with this model - https://tfhub.dev/tensorflow/lite-model/mobilenet_v1_1.0_224/1/default
 
