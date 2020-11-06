@@ -1,6 +1,6 @@
 ### USB Camera HAL
 
-AOSP external USB camera HAL in following link is enabled on arpi-11 build.
+AOSP external USB camera HAL documented in following link is enabled on arpi-11 build.
 
 https://source.android.com/devices/camera/external-usb-cameras
 
