@@ -14,5 +14,6 @@ https://github.com/android-rpi/RpCamera
 
 Image-Classifier code is added, which is clipped from https://github.com/hoitab/TFLClassify
 
-with this model - https://tfhub.dev/tensorflow/lite-model/mobilenet_v1_1.0_224/1/default
+with this model - http://download.tensorflow.org/models/mobilenet_v1_2018_08_02/mobilenet_v1_1.0_224.tgz
+
 
