@@ -40,7 +40,7 @@ Apply following changes under **hardware/interfaces/**
     bluetooth/1.0/default/vendor_interface.cc
     @@ line 343 @@ void VendorInterface::OnFirmwareConfigured(
        lib_interface_->op(BT_VND_OP_GET_LPM_IDLE_TIMEOUT, &lpm_timeout_ms);
-       ALOGI("%s: lpm_timeout_ms %d", __func__, lpm_timeout_ms);
+       ALOGI("%s: lpm_timeout_ms %d", __func__, lpm_timeout_ms);https://github.com/android-rpi/device_arpi_rpi4/wiki/arpi-11-%3A-framework-patch/
    
     -  bt_vendor_lpm_mode_t mode = BT_VND_LPM_ENABLE;
     +  bt_vendor_lpm_mode_t mode = BT_VND_LPM_DISABLE;
@@ -109,78 +109,5 @@ Apply following changes under **hardware/interfaces/**
          shared_libs: [
 
 
-### Enable cameraserver & mediaserver 64bit build
-
-Apply following changes under **frameworks/av/**
-
-    camera/cameraserver/Android.bp
-    @@ line 38
-             "android.hardware.camera.device@3.4",
-         ],
-    -    compile_multilib: "32",
-         cflags: [
-             "-Wall",
-
-
-    media/mediaserver/Android.bp
-    @@ line 34
-            "frameworks/av/services/mediaresourcemanager",
-         ],
-
-         // back to 32-bit, b/126502613
-    -    compile_multilib: "32",
-
-         init_rc: ["mediaserver.rc"],
-
-
-    services/mediacodec/Android.bp
-    @@ line 88
-             "android.hidl.memory@1.0",
-         ],
-
-    -    runtime_libs: [
-    -        "libstagefright_soft_aacdec",
-    -        "libstagefright_soft_aacenc",
-    -        "libstagefright_soft_amrdec",
-    -        "libstagefright_soft_amrnbenc",
-    -        "libstagefright_soft_amrwbenc",
-    -        "libstagefright_soft_avcdec",
-    -        "libstagefright_soft_avcenc",
-    -        "libstagefright_soft_flacdec",
-    -        "libstagefright_soft_flacenc",
-    -        "libstagefright_soft_g711dec",
-    -        "libstagefright_soft_gsmdec",
-    -        "libstagefright_soft_hevcdec",
-    -        "libstagefright_soft_mp3dec",
-    -        "libstagefright_soft_mpeg2dec",
-    -        "libstagefright_soft_mpeg4dec",
-    -        "libstagefright_soft_mpeg4enc",
-    -        "libstagefright_soft_opusdec",
-    -        "libstagefright_soft_rawdec",
-    -        "libstagefright_soft_vorbisdec",
-    -        "libstagefright_soft_vpxdec",
-    -        "libstagefright_soft_vpxenc",
-    -        "libstagefright_softomx_plugin",
-    -    ],
-    
-         // OMX interfaces force this to stay in 32-bit mode;
-    -    compile_multilib: "32",
-
-         init_rc: ["android.hardware.media.omx@1.0-service.rc"],
-
-
-
-Replace following file under **frameworks/av** with [mediacodec-arm64.policy](https://drive.google.com/file/d/1bIIippJC4axeo2-BlY8O6z40u8AhfPeB)
-
-    services/mediacodec/seccomp_policy/mediacodec-arm64.policy 
-
-
-
-After build and android working on the device, 
-**Video playback** could be tested by 'adb install [Cobalt_arm64.apk](https://drive.google.com/file/d/1MpEvgF18XvPfTAdufkxZtFiLNAIAO-eJ)' 
-
-(Select 720p in video-quality menu. 1080p has problem)
-
-The apk is built from https://www.cobalt.dev/development/setup-android.html
 
 
