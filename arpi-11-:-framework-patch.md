@@ -32,21 +32,6 @@ Apply following changes under packages/apps/TvSettings
              rearrangeViews();
 
 
-### Disable Low Power Mode of Bluetooth
-Patch from https://github.com/android-rpi/device_arpi_rpi4/issues/25#issuecomment-673996293
-
-Apply following changes under **hardware/interfaces/**
-
-    bluetooth/1.0/default/vendor_interface.cc
-    @@ line 343 @@ void VendorInterface::OnFirmwareConfigured(
-       lib_interface_->op(BT_VND_OP_GET_LPM_IDLE_TIMEOUT, &lpm_timeout_ms);
-       ALOGI("%s: lpm_timeout_ms %d", __func__, lpm_timeout_ms);https://github.com/android-rpi/device_arpi_rpi4/wiki/arpi-11-%3A-framework-patch/
-   
-    -  bt_vendor_lpm_mode_t mode = BT_VND_LPM_ENABLE;
-    +  bt_vendor_lpm_mode_t mode = BT_VND_LPM_DISABLE;
-       lib_interface_->op(BT_VND_OP_LPM_SET_MODE, &mode);
-
-
 ### Add HW reset on Bluetooth HCI startup_timer_expired()
 Workaround for bt_hci timeout. Information from following links :
 
@@ -87,6 +72,23 @@ Apply following patch under **system/bt/**
     +  hw_reset(false);
        abort();
      }
+
+
+### Disable Low Power Mode of Bluetooth
+Patch from https://github.com/android-rpi/device_arpi_rpi4/issues/25#issuecomment-673996293
+
+Apply following changes under **hardware/interfaces/**
+
+    bluetooth/1.0/default/vendor_interface.cc
+    @@ line 343 @@ void VendorInterface::OnFirmwareConfigured(
+       lib_interface_->op(BT_VND_OP_GET_LPM_IDLE_TIMEOUT, &lpm_timeout_ms);
+       ALOGI("%s: lpm_timeout_ms %d", __func__, lpm_timeout_ms);https://github.com/android-rpi/device_arpi_rpi4/wiki/arpi-11-%3A-framework-patch/
+   
+    -  bt_vendor_lpm_mode_t mode = BT_VND_LPM_ENABLE;
+    +  bt_vendor_lpm_mode_t mode = BT_VND_LPM_DISABLE;
+       lib_interface_->op(BT_VND_OP_LPM_SET_MODE, &mode);
+
+
 
 ### Enable audio & camera hal 64bit build
 
