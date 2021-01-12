@@ -18,4 +18,4 @@ Followings are built from https://github.com/SaschaWillems/Vulkan (Use abiFilter
 
 [radialblue_arm64.apk](https://drive.google.com/file/d/1-1eSFrAFItTvHSgKK7cXm0lNHYH9-bAL)
 
-Install with 'adb install [package_name].apk' command.
+Install with 'adb install [package_name].apk'
