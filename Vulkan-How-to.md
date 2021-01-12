@@ -16,4 +16,4 @@ Followings are built from https://github.com/SaschaWillems/Vulkan (Use abiFilter
 
 [deferred_arm64.apk](https://drive.google.com/file/d/1Wc4Fbr8eIXd0t5wJcS8APe07aEshG2BX)
 
-Install with 'adb install <package>.apk' command.
+Install with 'adb install package_name.apk' command.
