@@ -46,6 +46,7 @@ Apply following patch under **system/bt/**
        startup_future = NULL;
      }
 
+    +#include <fcntl.h>
     +#include <sys/ioctl.h>
     +static void hw_reset(bool reset) {
     +  unsigned buf[8] = { 8 * 4, 0, 0x38041, 8, 8, 128, 0, 0};
