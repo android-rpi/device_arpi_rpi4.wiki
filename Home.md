@@ -4,8 +4,8 @@ Screen resolution : 1280x720
 
 Keymap with generic PC keyboard
 - Esc : Back
-- F1 : Home (keyboard focus back to primary-display)
-- F9 : Start app on secondary-display when connected (keyboard focus moves also)
+- F1 : Home (key-focus comes back to primary-display)
+- F9 : Start app on secondary-display if it's connected (key-focus moves to it)
 - F11 : Volume Down
 - F12 : Volume Up
 
