@@ -1,6 +1,6 @@
 ### Fix frameworks/base build error 
 
-Apply 'git am [frameworks_base_0001.patch](https://drive.google.com/file/d/14Rs6W_kMZNM3Cwb_ILImY8U6inDqSeIT)' 
+Enter 'git am [frameworks_base_0001.patch](https://drive.google.com/file/d/14Rs6W_kMZNM3Cwb_ILImY8U6inDqSeIT)' 
 under **frameworks/base**
 
 
