@@ -76,25 +76,4 @@ Apply following changes under **hardware/interfaces/**
          shared_libs: [
 
 
-### Disable HDMI_CEC in TvSettings
-To enable Remotes & Accessories sub-menu
-
-Apply following changes under packages/apps/TvSettings
-
-    Settings/src/com/android/tv/settings/accessories/AddAccessoryActivity.java
-    @@ line 218
-                         fm.getFragment(savedInstanceState,
-                                 SAVED_STATE_CONTENT_FRAGMENT);
-             }
-    -        sendCecOtpCommand((result) -> {
-    -            if (result == HdmiControlManager.RESULT_SUCCESS) {
-    -                Log.i(TAG, "One Touch Play successful");
-    -            } else {
-    -                Log.i(TAG, "One Touch Play failed");
-    -            }
-    -        });
-     
-             rearrangeViews();
-
-
 
