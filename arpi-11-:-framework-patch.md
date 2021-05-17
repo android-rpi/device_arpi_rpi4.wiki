@@ -11,27 +11,6 @@ Apply following change under **platform_testing/**
          resolv_unit_test \
 
 
-### Disable HDMI_CEC in TvSettings
-To enable Remotes & Accessories sub-menu
-
-Apply following changes under packages/apps/TvSettings
-
-    Settings/src/com/android/tv/settings/accessories/AddAccessoryActivity.java
-    @@ line 218
-                         fm.getFragment(savedInstanceState,
-                                 SAVED_STATE_CONTENT_FRAGMENT);
-             }
-    -        sendCecOtpCommand((result) -> {
-    -            if (result == HdmiControlManager.RESULT_SUCCESS) {
-    -                Log.i(TAG, "One Touch Play successful");
-    -            } else {
-    -                Log.i(TAG, "One Touch Play failed");
-    -            }
-    -        });
-     
-             rearrangeViews();
-
-
 ### Add HW reset on Bluetooth HCI startup_timer_expired()
 Workaround for bt_hci timeout. Information from following links :
 
