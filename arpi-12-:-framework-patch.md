@@ -1,7 +1,20 @@
 ### Fix frameworks/base build error 
 
-Enter 'git am [frameworks_base_0001.patch](https://drive.google.com/file/d/14Rs6W_kMZNM3Cwb_ILImY8U6inDqSeIT)' 
+Enter 'git am [frameworks_base_s-beta-1.patch](https://drive.google.com/file/d/1Gn6a9RSF4CpFZB5yShQ_v5nvlinvWmMP)' 
 under **frameworks/base**
+
+
+### Fix art build error
+
+Apply following changes under **art/**
+
+    build/sdk/Android.bp
+    @@ line 233
+             // Needed for robolectric.
+    -        "core-libart-for-host",
+    +        "core-libart",
+    -        "okhttp-for-host",
+    +        "okhttp",
 
 
 ### Add HW reset on Bluetooth HCI startup_timer_expired()
