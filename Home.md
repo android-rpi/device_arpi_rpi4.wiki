@@ -2,7 +2,7 @@
 
 Screen resolution : 1280x720
 
-Keymap with generic PC keyboard
+Keymap with generic PC keyboard & RPi-400
 - Esc : Back
 - F1 : Home (key-focus comes back to primary-display)
 - F6 : Start app on secondary-display when possible (key-focus moves to it)
