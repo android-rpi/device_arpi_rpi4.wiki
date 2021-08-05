@@ -1,6 +1,6 @@
 ### Vulkan graphics API
 
-Vulkan HAL is enabled on arpi-11 build.
+Vulkan HAL is enabled on arpi-11/12 build.
 
 Entry-point for Android-Studio is following (Use arm64-v8a ABI)
 
