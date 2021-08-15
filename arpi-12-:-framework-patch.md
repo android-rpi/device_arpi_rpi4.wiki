@@ -68,7 +68,7 @@ Apply following changes under **hardware/interfaces/**
 Apply following changes under **hardware/interfaces/**
 
     camera/provider/2.5/default/Android.bp
-    @@ line 155
+    @@ line 164
          relative_install_path: "hw",
          srcs: ["external-service.cpp"],
     -    compile_multilib: "32",
