@@ -1,9 +1,5 @@
 ### Fix frameworks/base build error 
 
-Enter 'git am [frameworks_base_s-beta-2.patch](https://drive.google.com/file/d/1IQfue80Ef2Zi1UXwU46sCT4qtrue-VOh)' 
-under **frameworks/base**
-
-
 ### Add HW reset on Bluetooth HCI startup_timer_expired()
 Workaround for bt_hci timeout. Information from following links :
 
