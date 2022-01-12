@@ -1,5 +1,3 @@
-### Fix frameworks/base build error 
-
 ### Add HW reset on Bluetooth HCI startup_timer_expired()
 Workaround for bt_hci timeout. Information from following links :
 
