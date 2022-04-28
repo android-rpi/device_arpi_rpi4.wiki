@@ -1,6 +1,6 @@
 ### HW assembly example of Camera & Mic with RPi4
 
-![Camera & Mic with Raspberry Pi](https://drive.google.com/uc?export=view&id=1sLcN5oKRTTgydwqQMXbUOPC860lGGLvq)
+![Camera & Mic with Rpi4](https://drive.google.com/uc?export=view&id=1sLcN5oKRTTgydwqQMXbUOPC860lGGLvq)
 
 Original parts in the links below, or compatible ones could be used. And fixtures are at your choice. 
 
