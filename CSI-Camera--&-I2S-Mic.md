@@ -1,19 +1,20 @@
+### HW assembly example of Camera & Mic with RPi4
+
 ![Camera & Mic with Raspberry Pi](https://drive.google.com/uc?export=view&id=1sLcN5oKRTTgydwqQMXbUOPC860lGGLvq)
 
-https://www.raspberrypi.com/documentation/accessories/camera.html#hardware-specification
+Original parts in the links below, or compatible ones could be used. And fixtures are at your choice. 
 
-https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout/raspberry-pi-wiring-test
+**Camera Module v1 :** https://www.raspberrypi.com/documentation/accessories/camera.html#hardware-specification
 
-
-https://github.com/android-rpi/local_manifests/tree/arpi-12-camic
-
-https://github.com/android-rpi/device_arpi_rpi4/tree/arpi-12-camic
-
-https://github.com/android-rpi/kernel_manifest/tree/arpi-5.10-camic
-
-https://github.com/android-rpi/kernel_arpi/tree/arpi-5.10-camic
+**Stereo I2S Mic :** https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout/raspberry-pi-wiring-test
 
 
+### Source entry-point
+**aosp :** https://github.com/android-rpi/local_manifests/tree/arpi-12-camic
 
+**kernel :** https://github.com/android-rpi/kernel_manifest/tree/arpi-5.10-camic
 
-https://github.com/android-rpi/RpCamera/tree/tflite
+### Simple test-app
+**Camera :** https://github.com/android-rpi/RpCamera
+
+**Mic echo :** https://github.com/peyo-hd/MicTest
