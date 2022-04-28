@@ -2,7 +2,7 @@
 
 ![Camera & Mic with Rpi4](https://drive.google.com/uc?export=view&id=1sLcN5oKRTTgydwqQMXbUOPC860lGGLvq)
 
-Original parts in the links below, or compatible ones could be used. And fixtures are at your choice. 
+Original parts in the links below, or cheaper compatible ones could be used. And fixtures are at your choice. 
 
 **Camera Module v1 :** https://www.raspberrypi.com/documentation/accessories/camera.html#hardware-specification
 
