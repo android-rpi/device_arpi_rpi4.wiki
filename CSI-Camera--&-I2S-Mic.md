@@ -14,7 +14,7 @@ Original parts in the links below, or cheaper compatible ones could be used. And
 
 **kernel :** https://github.com/android-rpi/kernel_manifest/tree/arpi-5.10-camic
 
-/external/libcamera porting for RPi is pulled from https://github.com/glodroid
+/external/libcamera porting for RPi4 is pulled from https://github.com/glodroid
 
 ### Simple test-app
 **camera :** https://github.com/android-rpi/RpCamera
