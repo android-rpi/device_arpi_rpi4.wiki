@@ -1,0 +1,1 @@
+https://github.com/android-rpi/local_manifests/tree/arpi-12-camic
