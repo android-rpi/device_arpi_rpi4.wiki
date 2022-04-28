@@ -15,6 +15,6 @@ Original parts in the links below, or cheaper compatible ones could be used. And
 **kernel :** https://github.com/android-rpi/kernel_manifest/tree/arpi-5.10-camic
 
 ### Simple test-app
-**Camera :** https://github.com/android-rpi/RpCamera
+**camera :** https://github.com/android-rpi/RpCamera
 
-**Mic echo :** https://github.com/peyo-hd/MicTest
+**mic echo :** https://github.com/peyo-hd/MicTest
