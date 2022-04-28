@@ -19,4 +19,4 @@ Original parts in the links below, or cheaper compatible ones could be used. And
 
 **mic echo :** https://github.com/peyo-hd/MicTest
 
-Audio output is working only with the stereo audio port next to hdmi ports.
+Audio output is working only with the stereo audio port next to the hdmi ports.
