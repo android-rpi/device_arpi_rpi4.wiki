@@ -4,7 +4,7 @@
 
 Original parts in the links below, or cheaper compatible ones could be used. And the fixtures are at your choice. 
 
-**Camera Module v1 :** https://www.raspberrypi.com/documentation/accessories/camera.html#hardware-specification
+**Camera Module v1 & v2 :** https://www.raspberrypi.com/documentation/accessories/camera.html#hardware-specification
 
 **Stereo I2S Mic :** https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout/raspberry-pi-wiring-test
 
