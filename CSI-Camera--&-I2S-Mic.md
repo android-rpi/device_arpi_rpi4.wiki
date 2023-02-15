@@ -10,9 +10,9 @@ Original parts in the links below, or cheaper compatible ones could be used. And
 
 
 ### Source entry-point
-**aosp :** https://github.com/android-rpi/local_manifests/tree/arpi-12-camic
+**aosp :** https://github.com/android-rpi/local_manifests/tree/arpi-13-camic
 
-**kernel :** https://github.com/android-rpi/kernel_manifest/tree/arpi-5.10-camic
+**kernel :** https://github.com/android-rpi/kernel_manifest/tree/arpi-5.15-camic
 
 /external/libcamera porting for RPi4 is pulled from https://github.com/glodroid
 
@@ -21,4 +21,4 @@ Original parts in the links below, or cheaper compatible ones could be used. And
 
 **mic echo :** https://github.com/peyo-hd/MicTest
 
-Audio output is working only with the stereo audio port - next to the hdmi ports.
+Audio output is working only with 3.5mm headphone port.
